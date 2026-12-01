@@ -23,32 +23,20 @@
 
 </div>
 
-        name     = "Bala Sanjay R"
-        role     = "EEE Student | Software & IoT Builder"
-        college  = "KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore"
-        batch    = "2024 – 2028"
-        cgpa     = 8.12
-        base     = "Udumalpet, Tamil Nadu, India 🇮🇳"
+👋 Hi, I'm **Bala Sanjay R**, a third-year B.E. Electrical and Electronics Engineering student at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**, based in Udumalpet, Tamil Nadu.
 
-        languages = ["C", "C++", "Java", "Python", "JavaScript"]
-        hardware  = ["Arduino Uno", "ESP32", "RFID", "Fingerprint", "MQ2", "PPG/GSR sensors"]
-        superpower = "Connecting hardware, software and AI into one working system"
+I like building practical projects that combine **programming, electronics, embedded systems and IoT**, especially ones that work with sensor data and automation.
 
-    
-            "🔌 Build IoT systems that sense, decide and act",
-            "🤖 Train ML models on real sensor data",
-            "📱 Create web portals and mobile apps to control hardware",
-            "🧩 Solve problems with DSA on CodeChef and LeetCode",
-
-
-        return "Learning continuously, building practically."
-```
+- 🔌 Building IoT systems that sense, decide and act
+- 🤖 Training ML models on real sensor data
+- 📱 Creating web portals and mobile apps to control hardware
+- 🧩 Practising DSA on CodeChef and LeetCode
 
 <div align="center">
 
-| 🎯 Focus | 🛠️ Builds | 🏆 Quick Facts |
-|:--------:|:---------:|:--------------:|
-| Embedded Systems<br>IoT<br>AI / ML | Health bands<br>Smart ration dispenser<br>Energy meters | CodeChef max rating **1125**<br>**218** problems solved<br>**2** industry internships |
+| 🎓 Education | 🎯 Focus | 🛠️ Builds | 🏆 Quick Facts |
+|:------------:|:--------:|:---------:|:--------------:|
+| B.E. EEE<br>2024 – 2028<br>CGPA **8.12** | Embedded Systems<br>IoT<br>AI / ML | Health bands<br>Smart ration dispenser<br>Energy meters | CodeChef max rating **1125**<br>**218** problems solved<br>**2** industry internships |
 
 </div>
 
