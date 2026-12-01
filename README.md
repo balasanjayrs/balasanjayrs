@@ -23,7 +23,7 @@
 
 </div>
 
-👋 Hi, I'm **Bala Sanjay R**, a third-year B.E. Electrical and Electronics Engineering student at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**, based in Udumalpet, Tamil Nadu.
+👋 Hi, I'm **Bala Sanjay R**, B.E. Electrical and Electronics Engineering student at **KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore**, based in Udumalpet, Tamil Nadu.
 
 I like building practical projects that combine **programming, electronics, embedded systems and IoT**, especially ones that work with sensor data and automation.
 
