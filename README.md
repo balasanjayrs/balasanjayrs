@@ -23,29 +23,24 @@
 
 </div>
 
-```python
-class BalaSanjay:
-    def __init__(self):
-        self.name     = "Bala Sanjay R"
-        self.role     = "EEE Student | Software & IoT Builder"
-        self.college  = "KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore"
-        self.batch    = "2024 – 2028"
-        self.cgpa     = 8.12
-        self.base     = "Udumalpet, Tamil Nadu, India 🇮🇳"
+        name     = "Bala Sanjay R"
+        role     = "EEE Student | Software & IoT Builder"
+        college  = "KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore"
+        batch    = "2024 – 2028"
+        cgpa     = 8.12
+        base     = "Udumalpet, Tamil Nadu, India 🇮🇳"
 
-        self.languages = ["C", "C++", "Java", "Python", "JavaScript"]
-        self.hardware  = ["Arduino Uno", "ESP32", "RFID", "Fingerprint", "MQ2", "PPG/GSR sensors"]
-        self.superpower = "Connecting hardware, software and AI into one working system"
+        languages = ["C", "C++", "Java", "Python", "JavaScript"]
+        hardware  = ["Arduino Uno", "ESP32", "RFID", "Fingerprint", "MQ2", "PPG/GSR sensors"]
+        superpower = "Connecting hardware, software and AI into one working system"
 
-    def what_i_do(self):
-        return [
+    
             "🔌 Build IoT systems that sense, decide and act",
             "🤖 Train ML models on real sensor data",
             "📱 Create web portals and mobile apps to control hardware",
             "🧩 Solve problems with DSA on CodeChef and LeetCode",
-        ]
 
-    def motto(self):
+
         return "Learning continuously, building practically."
 ```
 
