@@ -15,24 +15,49 @@
 
 ## 🧠 About Me
 
+<div align="center">
+
+### ⚡ Where Electrical Engineering meets Code ⚡
+
+*I turn sensor signals into smart solutions.*
+
+</div>
+
 ```python
-name      = "Bala Sanjay R"
-location  = "Udumalpet, Tamil Nadu, India"
-degree    = "B.E. – Electrical and Electronics Engineering (2024–2028)"
-college   = "KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore"
-cgpa      = 8.12
+class BalaSanjay:
+    def __init__(self):
+        self.name     = "Bala Sanjay R"
+        self.role     = "EEE Student | Software & IoT Builder"
+        self.college  = "KIT – Kalaignarkarunanidhi Institute of Technology, Coimbatore"
+        self.batch    = "2024 – 2028"
+        self.cgpa     = 8.12
+        self.base     = "Udumalpet, Tamil Nadu, India 🇮🇳"
 
-skills    = ["C", "C++", "Java", "Python", "HTML", "CSS", "JavaScript",
-             "DSA", "OOP", "TensorFlow", "Flutter", "MySQL",
-             "Arduino Uno", "ESP32", "Sensor Integration", "Circuit Debugging",
-             "Git", "GitHub", "VS Code"]
+        self.languages = ["C", "C++", "Java", "Python", "JavaScript"]
+        self.hardware  = ["Arduino Uno", "ESP32", "RFID", "Fingerprint", "MQ2", "PPG/GSR sensors"]
+        self.superpower = "Connecting hardware, software and AI into one working system"
 
-interests = ["Software Development", "Artificial Intelligence",
-             "Machine Learning", "Embedded Systems", "IoT",
-             "Electrical and Electronics Systems"]
+    def what_i_do(self):
+        return [
+            "🔌 Build IoT systems that sense, decide and act",
+            "🤖 Train ML models on real sensor data",
+            "📱 Create web portals and mobile apps to control hardware",
+            "🧩 Solve problems with DSA on CodeChef and LeetCode",
+        ]
+
+    def motto(self):
+        return "Learning continuously, building practically."
 ```
 
-I'm an Electrical and Electronics Engineering student interested in building practical solutions that combine programming, electronics, embedded systems, and IoT. I enjoy working on projects involving sensor data, automation, and software applications.
+<div align="center">
+
+| 🎯 Focus | 🛠️ Builds | 🏆 Quick Facts |
+|:--------:|:---------:|:--------------:|
+| Embedded Systems<br>IoT<br>AI / ML | Health bands<br>Smart ration dispenser<br>Energy meters | CodeChef max rating **1125**<br>**218** problems solved<br>**2** industry internships |
+
+</div>
+
+> 💡 *I enjoy projects where a line of code makes something in the real world move, measure or protect.*
 
 ---
 
