@@ -1,11 +1,13 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=9,20&height=180&section=header&text=BALA+SANJAY+R&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=EEE+Student+%7C+Software+%26+IoT+Projects&descAlignY=62&descSize=16)
+# BALA SANJAY R
+### EEE Student | Software & IoT Projects
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=B.E+EEE+Student+%40+KIT+Coimbatore;Java+%7C+Python+%7C+C;AI%2FML+%7C+Embedded+Systems+%7C+IoT;Building+Projects+That+Solve+Real-World+Problems)](https://git.io/typing-svg)
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/balasanjayrs)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balasanjayrs@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/balasanjayr/)
 
 </div>
 
@@ -52,12 +54,12 @@ I'm an Electrical and Electronics Engineering student interested in building pra
 
 ---
 
-## 📈 GitHub Stats
+## 📈 GitHub
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=balasanjayrs&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdae&icon_color=00c896&text_color=c9d1d9&border_radius=10" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=balasanjayrs&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdae&text_color=c9d1d9&langs_count=8&border_radius=10" />
+[![Followers](https://img.shields.io/github/followers/balasanjayrs?style=for-the-badge&logo=github&label=Followers&color=38bdae)](https://github.com/balasanjayrs?tab=followers)
+[![Repositories](https://img.shields.io/badge/View-Repositories-00c896?style=for-the-badge&logo=github)](https://github.com/balasanjayrs?tab=repositories)
 
 </div>
 
@@ -168,7 +170,5 @@ I'm an Electrical and Electronics Engineering student interested in building pra
 <div align="center">
 
 *"Learning continuously, building practically, and improving every day."*
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=9,20&height=120&section=footer)
 
 </div>
